@@ -668,7 +668,41 @@
     button, input, select, textarea {
       font: inherit
     }
-</style>
+    .showcase-screen { padding:12px; background:#f4f6fc; }
+    .gemini-brand { display:flex; align-items:center; gap:6px; color:#24304a; font-size:12px; font-weight:800; margin:1px 1px 12px; }
+    .gemini-spark { font-size:20px; line-height:1; background:linear-gradient(135deg,#4285f4,#9b72cb,#d96570); background-clip:text; -webkit-text-fill-color:transparent; }
+    .gemini-brand small { margin-left:auto; color:#78839a; font-size:8px; letter-spacing:.08em; }
+    .web-preview { height:224px; position:relative; overflow:hidden; border-radius:10px; background:linear-gradient(145deg,#f8e9d9,#e5d8f1 52%,#b9c8e9); padding:12px; }
+    .preview-nav { display:flex; justify-content:space-between; color:#283049; font-size:8px; }
+    .preview-nav b { font-size:11px; }
+    .preview-copy { position:absolute; left:13px; top:72px; z-index:1; display:flex; flex-direction:column; }
+    .preview-copy small { font-size:6px; letter-spacing:.12em; color:#554b68; }
+    .preview-copy strong { font-size:19px; line-height:1.08; letter-spacing:-.06em; color:#26243a; margin:5px 0 9px; }
+    .preview-copy i { width:72px; height:3px; background:#ffffffb8; border-radius:4px; margin:3px 0; }
+    .preview-copy i:last-child { width:50px; }
+    .preview-visual { position:absolute; right:-5px; bottom:-9px; width:51%; height:73%; border-radius:80px 80px 0 0; background:linear-gradient(155deg,#f7cda6,#a696d8 65%,#756db4); }
+    .preview-visual span { position:absolute; top:25px; left:30px; font-size:26px; color:#fff9d8; }
+    .preview-visual div { position:absolute; bottom:0; left:21px; width:66px; height:92px; border-radius:40px 40px 0 0; background:linear-gradient(150deg,#f3c8b7,#876c9b); }
+    .preview-visual div:last-child { left:75px; height:66px; background:linear-gradient(150deg,#f9dfba,#6987a6); }
+    .design-caption { display:flex; justify-content:space-between; margin-top:8px; color:#68758b; font-size:8px; }
+    .design-caption b { color:#516ef2; }
+    .app-device { width:43% !important; padding:10px !important; }
+    .app-preview { position:relative; min-height:215px; overflow:hidden; border-radius:13px; padding:10px 9px 26px; color:#28324a; background:#fbfaf7; }
+    .app-top { display:flex; justify-content:space-between; font-size:6px; font-weight:800; }
+    .app-greeting { margin:16px 0 10px; font-size:9px; line-height:1.3; }
+    .app-greeting b { font-size:12px; }
+    .app-greeting span { color:#765df0; }
+    .app-banner { position:relative; height:80px; padding:9px; border-radius:9px; background:linear-gradient(135deg,#d7d1fa,#f2d7c9); }
+    .app-banner small { display:block; font-size:5px; letter-spacing:.1em; }
+    .app-banner strong { display:block; margin-top:5px; font-size:10px; line-height:1.15; }
+    .app-banner i { position:absolute; right:8px; bottom:8px; font-style:normal; }
+    .app-label { margin:12px 0 6px; font-size:6px; font-weight:800; letter-spacing:.08em; }
+    .app-tiles { display:flex; gap:4px; }
+    .app-tiles i { height:34px; flex:1; border-radius:5px; background:linear-gradient(145deg,#e8e0d7,#c9d4e8); }
+    .app-tiles i:nth-child(2) { background:linear-gradient(145deg,#f0d6ce,#dfc9f0); }
+    .app-tiles i:nth-child(3) { background:linear-gradient(145deg,#d4e4df,#bad0d1); }
+    .app-tabbar { position:absolute; bottom:0; left:0; right:0; display:flex; justify-content:space-around; padding:6px 0; background:#fff; color:#827b9b; font-size:8px; }
+    .app-caption { padding-top:5px; text-align:center; color:#68758b; font-size:8px; }</style>
 </head>
 
 <body>
@@ -691,27 +725,19 @@
                 class="pill">HTML &amp; CSS</span><span class="pill">RESPONSIVE WEB</span></div>
             <a class="cta" href="#curriculum">수업 커리큘럼 보기 <span>↘</span></a>
           </div>
-          <div aria-label="앱 디자인과 코드 화면을 표현한 그래픽" class="visual">
+          <div aria-label="Gemini 로고와 웹·앱 디자인 시안" class="visual">
             <div class="device main">
               <div class="windowbar"><i></i><i></i><i></i></div>
-              <div class="screen">
-                <div class="screen-title">APP UI · DESIGN SYSTEM</div>
-                <div class="mock-head"></div>
-                <div class="mock-line"></div>
-                <div class="mock-line short"></div>
-                <div class="mock-cards">
-                  <div class="mock-card"></div>
-                  <div class="mock-card"></div>
-                  <div class="mock-card"></div>
-                </div>
-                <div style="height:9px;background:#dfe7ff;border-radius:5px;margin-top:15px;width:75%"></div>
+              <div class="screen showcase-screen">
+                <div class="gemini-brand"><span class="gemini-spark">✦</span><span>Gemini</span><small>WEB DESIGN</small></div>
+                <div class="web-preview"><div class="preview-nav"><b>studio</b><span>ABOUT　 WORK　 CONTACT</span></div><div class="preview-copy"><small>DESIGN YOUR NEXT</small><strong>Ideas into<br />experiences.</strong><i></i><i></i></div><div class="preview-visual"><span>✦</span><div></div><div></div></div></div>
+                <div class="design-caption"><span>웹사이트 메인 화면</span><b>01</b></div>
               </div>
             </div>
-            <div class="device side">
+            <div class="device side app-device">
               <div class="windowbar"><i></i><i></i><i></i></div>
-              <div class="code"><b>&lt;section&gt;</b><br /> &lt;h1&gt;My App&lt;/h1&gt;<br />
-                &lt;button&gt;Start&lt;/button&gt;<br /><b>&lt;/section&gt;</b><br /><br /><span
-                  style="color:#8bd6bc">.app-card</span> {<br /> display: flex;<br /> gap: 16px;<br />}</div>
+              <div class="app-preview"><div class="app-top"><span>9:41</span><span>●●●</span></div><div class="app-greeting">Good morning,<br /><b>Alexandra</b> <span>✦</span></div><div class="app-banner"><small>YOUR DAILY SPACE</small><strong>Make room<br />for what matters.</strong><i>→</i></div><div class="app-label">YOUR PROJECTS</div><div class="app-tiles"><i></i><i></i><i></i></div><div class="app-tabbar"><span>⌂</span><span>◫</span><span>♡</span><span>◉</span></div></div>
+              <div class="app-caption">앱 디자인 시안</div>
             </div>
           </div>
         </div>
@@ -871,8 +897,7 @@
       <div class="wrap">
         <div class="kicker">FINAL PROJECT</div>
         <h2>나만의 웹사이트를 직접 제작해 보세요!</h2>
-        <p class="section-intro">아래 예시와 같이 주제를 정하고, Gemini로 기획한 뒤 HTML/CSS를 활용해 브라우저에서 실행되는 반응형 웹페이지를 제작해 보세요. 완성한 결과물은
-          포트폴리오로 정리합니다.</p>
+        <p class="section-intro">아래 예시와 같이 주제를 정하고, Gemini로 기획한 뒤 HTML/CSS를 활용해 브라우저에서 실행되는 반응형 웹페이지를 제작해 보세요. </p>
         <div class="project-grid">
           <article class="project">
             <div class="icon">✓</div>
@@ -1055,23 +1080,11 @@
       font: inherit
     }
 </style>
-    <section class="section">
-      <div class="wrap">
-        <div class="kicker">TOOLS &amp; OUTCOMES</div>
-        <h2>사용 도구와 최종 결과물</h2>
-        <p class="section-intro">AI가 생성한 결과물을 그대로 사용하는 데 그치지 않고, 직접 검토하고 수정하며 완성도를 높이는 과정이 중요합니다.</p>
-        <div class="tools"><span class="tool">Gemini · 기획 / 코드 생성·최적화</span><span class="tool">Visual Studio Code · 코드
-            편집</span><span class="tool">HTML · 시맨틱 마크업</span><span class="tool">CSS · UI / 반응형 구현</span><span
-            class="tool">Chrome · 실행 및 검수</span><span class="tool">Figma · 화면 설계</span></div>
-        <div style="height:20px"></div>
-        <div class="note"><b>수강생 최종 제출물</b><br />① 웹페이지 기획안 및 요구사항　② 화면 설계 시안　③ HTML/CSS 소스 코드　④ 브라우저에서 실행되는 반응형 웹페이지　⑤
-          프로젝트 포트폴리오</div>
-      </div>
-    </section>
+    
     <section class="final">
       <div class="wrap">
         <div class="kicker" style="color:#91adff">FROM IDEA TO INTERFACE</div>
-        <h2>Gemini와 함께 기획하고, 웹 표준 기술로 직접 구현해 보세요</h2>
+        <h2>AI와 함께 기획하고, 웹 표준 기술로 직접 구현해 보세요</h2>
         <p>Gemini를 활용해 웹페이지 제작 방향을 정하고, HTML/CSS로 구현한 뒤 반응형 화면과 코드 품질을 점검해 포트폴리오로 완성합니다.</p>
         <a class="cta" href="#about">교육 과정 다시 보기 <span>↑</span></a>
       </div>
@@ -1081,6 +1094,11 @@
 </body>
 
 </html>
+
+
+
+
+
 
 
 
